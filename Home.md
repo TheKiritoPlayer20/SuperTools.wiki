@@ -1,1 +1,1 @@
-Super Tools Wiki
+Forge-Mods wiki
